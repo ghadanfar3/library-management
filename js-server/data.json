@@ -1,0 +1,138 @@
+{
+  "authors": [
+    {
+      "name": "Ghadanfar",
+      "nationality": "Syrian",
+      "id": "elk-0EYiruI"
+    },
+    {
+      "name": "ehsan",
+      "nationality": "syrain",
+      "id": "Dhu-nwiD1Uo"
+    },
+    {
+      "name": "adnan",
+      "nationality": "syrain",
+      "id": "tZLgOrpwBHo"
+    },
+    {
+      "name": "Rami",
+      "nationality": "Syrain",
+      "id": "GJR3HXU-uLY"
+    },
+    {
+      "name": "M.Ammar Farha",
+      "nationality": "Salamiyah",
+      "id": "sbbEafKlR_k"
+    }
+  ],
+  "books": [
+    {
+      "title": "ai",
+      "authorId": "GJR3HXU-uLY",
+      "category": "python",
+      "available": true,
+      "id": "3newIxszPK8"
+    },
+    {
+      "title": "lu",
+      "authorId": "GJR3HXU-uLY",
+      "category": "c++",
+      "available": true,
+      "id": "38olyTiOiD0"
+    },
+    {
+      "title": "Exercitationem itaqu",
+      "authorId": "Dhu-nwiD1Uo",
+      "category": "Sed sunt odit ut inc",
+      "available": true,
+      "id": "8IN2stPseHM"
+    },
+    {
+      "title": "learn programming",
+      "authorId": "elk-0EYiruI",
+      "category": "php",
+      "available": true,
+      "id": "DkPfFuO1D9Q"
+    },
+    {
+      "title": "back-end",
+      "authorId": "tZLgOrpwBHo",
+      "category": "laravel",
+      "available": true,
+      "id": "aM9IQN02Rok"
+    },
+    {
+      "title": "Nabd",
+      "authorId": "elk-0EYiruI",
+      "category": "romantic",
+      "available": true,
+      "id": "SEfrm0Pg2R0"
+    },
+    {
+      "title": "Full-Stack",
+      "authorId": "sbbEafKlR_k",
+      "category": " learn progarmming(cute)",
+      "available": true,
+      "id": "-KBlW1KEx3o"
+    },
+    {
+      "title": "x",
+      "authorId": "sbbEafKlR_k",
+      "category": "fags",
+      "available": false,
+      "id": "MySljcIYHKk"
+    }
+  ],
+  "borrows": [
+    {
+      "bookId": "38olyTiOiD0",
+      "borrowerName": "ghad",
+      "borrowDate": "2026-09-03",
+      "returnDate": "2026-10-02",
+      "id": "qNA9bDDH6jE"
+    },
+    {
+      "bookId": "8IN2stPseHM",
+      "borrowerName": "ahmad",
+      "borrowDate": "2026-09-15",
+      "returnDate": "2026-09-28",
+      "id": "DfSvkNCrAF0"
+    },
+    {
+      "bookId": "38olyTiOiD0",
+      "borrowerName": "ghadanfar",
+      "borrowDate": "2026-09-10",
+      "returnDate": "2026-09-28",
+      "id": "gJWJhap14n4"
+    },
+    {
+      "bookId": "8IN2stPseHM",
+      "borrowerName": "ghalib",
+      "borrowDate": "2026-09-17",
+      "returnDate": "2026-09-28",
+      "id": "GBz1hxYnJUU"
+    },
+    {
+      "bookId": "SEfrm0Pg2R0",
+      "borrowerName": "ali",
+      "borrowDate": "2026-09-28",
+      "returnDate": "2026-09-28",
+      "id": "LWoKjFT_ge8"
+    },
+    {
+      "bookId": "SEfrm0Pg2R0",
+      "borrowerName": "Ahmad",
+      "borrowDate": "2026-09-30",
+      "returnDate": "2026-09-29",
+      "id": "wqDbz05-trQ"
+    },
+    {
+      "bookId": "MySljcIYHKk",
+      "borrowerName": "hgfhgfghf",
+      "borrowDate": "2026-09-29",
+      "returnDate": "",
+      "id": "TILbpWN1AYA"
+    }
+  ]
+}
